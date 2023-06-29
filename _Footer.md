@@ -9,5 +9,5 @@ Si tienes alguna pregunta o necesitas más información sobre el Sistema de Fact
 
 Esperamos que esta documentación te haya sido útil. ¡Gracias por utilizar el Sistema de Facturación para Restaurante utilizando Tkinter!
 
-*Este wiki ha sido creado por **Terror Al Ejecutar** y está sujeto a los términos y condiciones de GitHub.*
+*Este wiki ha sido creado por **Terror Al Ejecutar** para la tecnicatura Universitaria en Programación de la UTN-FRSR y está sujeto a los términos y condiciones de GitHub.*
 
