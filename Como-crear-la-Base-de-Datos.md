@@ -27,4 +27,4 @@ CREATE TABLE facturas (
 
 Esto creará la tabla "facturas" con las columnas necesarias para almacenar los datos.
 
-Una vez que hayas seguido estos pasos, la base de datos y la tabla estarán creadas y podrás utilizar el código proporcionado para interactuar con la base de datos "facturacion". Asegúrate de tener la configuración de conexión correcta en el código, incluyendo el nombre de usuario, contraseña y nombre de la base de datos en el objeto conexion en el método __init__ de la clase DAO.1. 1. 1. 
+Una vez que hayas seguido estos pasos, la base de datos y la tabla estarán creadas y podrás utilizar el código proporcionado para interactuar con la base de datos "facturacion". Asegúrate de tener la configuración de conexión correcta en el código, incluyendo el nombre de usuario, contraseña y nombre de la base de datos en el objeto conexion en el método __init__ de la clase DAO.
