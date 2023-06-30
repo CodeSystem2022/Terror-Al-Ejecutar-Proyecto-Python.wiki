@@ -1,7 +1,7 @@
 # Sistema de Facturación para Restaurante utilizando Tkinter
 
 ### Introducción:
-El Sistema de Facturación para Restaurante es una aplicación desarrollada en Python utilizando la biblioteca Tkinter. Este sistema permite a los usuarios seleccionar y registrar los productos y servicios consumidos por los clientes, calcular el total de la factura, generar un recibo y guardar los detalles de la transacción en un archivo de texto.
+El Sistema de Facturación para Restaurante es una aplicación desarrollada en Python utilizando la biblioteca Tkinter y conexión a base de datos Mysql. Este sistema permite a los usuarios seleccionar y registrar los productos y servicios consumidos por los clientes, calcular el total de la factura, generar un recibo y guardar los detalles de la transacción en un archivo de texto.
 
 ### Descripción del código:
 El código comienza importando los módulos necesarios, como Tkinter para la interfaz gráfica de usuario, random para generar números aleatorios y datetime para obtener la fecha y hora actuales. También se importan filedialog y messagebox para la funcionalidad de guardar el recibo y mostrar mensajes de información al usuario.
